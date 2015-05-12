@@ -8,7 +8,8 @@ OctaveForge process: http://octave.sourceforge.net/developers.html
 TODO: read this during next release, and update below.
 
 TODO: There was a thread on octave-maintainers maillist about automating
-most of this with a Makefile.  Find and investigate.
+most of this with a Makefile.  The latest version of this Makefile is typically
+in the "interval" package.  We might consider adopting it for doctest too.
 
 
 Checklist
