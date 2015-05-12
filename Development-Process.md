@@ -32,7 +32,7 @@ Checklist
       - generate_package_html ("doctest", "html", options)
 
   * Make a package: use fresh clone or copy the directory to "doctest-0.3.0".
-    From inside "doctest" delete .git, .gitignore, and .travis.yml file (anything
+    From inside "doctest" delete .git, .gitignore, .travis.yml, Makefile (anything
     that doesn't belong in release).  Then "tar -zcvf doctest-0.3.0 doctest-0.3.0.tar.gz".
 
   * If packages seem ok, then tag the repo with:
