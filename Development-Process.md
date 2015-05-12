@@ -33,7 +33,7 @@ Checklist
 
   * Make a package: use fresh clone or copy the directory to "doctest-0.3.0".
     From inside "doctest" delete .git, .gitignore, .travis.yml, Makefile (anything
-    that doesn't belong in release).  Then "tar -zcvf doctest-0.3.0 doctest-0.3.0.tar.gz".
+    that doesn't belong in release).  Then "tar -zcvf doctest-0.3.0.tar.gz doctest-0.3.0".
 
   * If packages seem ok, then tag the repo with:
 
