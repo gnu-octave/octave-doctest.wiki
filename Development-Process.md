@@ -1,3 +1,23 @@
+Suggestions for work flow
+=========================
+
+These guidelines assume an active development team, adjust as appropriate.  They are based roughly on the SymPy work flow.
+
+  * In general, significant changes should be done through "pull requests".
+  * As the software becomes more mature, these should be +1'd by another developer before merging.
+  * Or in absence of a reviewer, state that you intend to merge in e.g., 24 hours.
+  * Minor fixes can be pushed directly by those with commit access.  Use your good judgment.
+    When in doubt, do a pull request.
+  * Your changes should add tests where appropriate.
+
+
+Testing
+=======
+
+Doctest comes with a number of tests which are quite appropriately written in the doctest format.
+Before committing changes, please make sure that `doctest doctest` runs happily (otherwise, the [travis-ci](https://travis-ci.org/catch22/octave-doctest) continuous integration service will likely send you a gently reminder that you broke the build :smiley:).
+
+
 Publishing a new release
 ========================
 
@@ -66,10 +86,3 @@ AFTER release
 
   * Leave old version in DESCRIPTION ("-dev" not supported here).  We
     will bump it at the next release.  FIXME: this is unfortunate.
-
-
-Testing
-=======
-
-Doctest comes with a number of tests which are quite appropriately written in the doctest format.
-Before committing changes, please make sure that `doctest doctest` runs happily (otherwise, the [travis-ci](https://travis-ci.org/catch22/octave-doctest) continuous integration service will likely send you a gently reminder that you broke the build :smiley:).
