@@ -10,6 +10,8 @@ These guidelines assume an active development team, adjust as appropriate.  They
     When in doubt, do a pull request.
   * Your changes should add tests where appropriate.
 
+Note that it is possible to send pull requests without commit access to the repository.
+
 
 Testing
 =======
