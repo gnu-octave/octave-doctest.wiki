@@ -27,15 +27,14 @@ We use x.y.z.  Bump y for minor changes or z for "micro" changes (bug
 fixes etc).
 
 OctaveForge process: http://octave.sourceforge.net/developers.html
-TODO: read this during next release, and update below.
 
-TODO: There was a thread on octave-maintainers maillist about automating
-most of this with a Makefile.  The latest version of this Makefile is typically
-in the "interval" package.  We might consider adopting it for doctest too.
+Many of the items below on the checklist are automated by the maintainer Makefile in the root directory: see "make help". 
 
 
 Checklist
 ---------
+
+(**Caution: parts may be obsolete, see maintainer Makefile(()
 
   * Update doctest.m:
 
