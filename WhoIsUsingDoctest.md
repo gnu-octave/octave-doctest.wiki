@@ -1,3 +1,3 @@
 - [Octave-Forge Interval](http://octave.sourceforge.net/interval/)
 - [Octave-Forge Symbolic](http://octave.sourceforge.net/symbolic/)
-- [QuantBox](https://github.com/catch22/quantbox/)
+- [Quantbox](https://github.com/catch22/quantbox/)
