@@ -34,8 +34,6 @@ Many of the items below on the checklist are automated by the maintainer Makefil
 Checklist
 ---------
 
-(**Caution: parts may be obsolete, see maintainer Makefile(()
-
   * Update doctest.m:
 
       - update version number (remove "-dev", check if bump needed).
@@ -44,33 +42,28 @@ Checklist
 
   * Update NEWS file (date, version number, reformat).
 
-  * Double-check version number in Makefile.
+  * Commit (locally for now, no need to push yet).  **Now you can test locally (using make commands below).**
 
-  * Test regenerating the html documentation.
-      - pkg install -forge generate_html
-      - pkg load generate_html
-      - options = get_html_options ("octave-forge");
-      - generate_package_html ("doctest", "html", options)
+  * If packages seem ok, then tag the repo:
 
-  * Make a package: use fresh clone or copy the directory to "doctest-0.3.0".
-    From inside "doctest" delete .git, .gitignore, .travis.yml, Makefile (anything
-    that doesn't belong in release).  Then "tar -zcvf doctest-0.3.0.tar.gz doctest-0.3.0".
+      - `git tag -a v2.0.0 -m "Version 2.0.0"`
 
-  * If packages seem ok, then tag the repo with:
+      - `git push --tags origin master`.  If messed up and want to change
+        anything after this, need to bump version number (tag is public).
 
-    `git tag -a v2.0.0 -m "Version 2.0.0"`
+      - Push and push tags to sourceforge.
 
-  * `git push --tags origin master`.  If messed up and want to change
-    anything after this, need to bump version number (tag is public).
+  * Use the maintainer Makefile
 
-  * Push and push tags to sourceforge.
+      - make clean
+      - make octave_pkg
+      - make octave_html
+      - make matlab_pkg
 
-  * Then redo the packages.
+  * The packages will be in `tmp/`
 
       - compute the md5sums, upload the packages to github release
         page, and copy-paste the md5sums.
-
-      - regenerating the html documentation.
 
       - create ticket for binaries and doc tarball on sourceforge.
 
@@ -82,8 +75,6 @@ AFTER release
   * Bump version to the next anticipated version and append "-dev" in
     in doctest.m.  See
     [PEP 440](https://www.python.org/dev/peps/pep-0440).
-
-  * Update version numbers in Makefile.
 
   * Leave old version in DESCRIPTION ("-dev" not supported here).  We
     will bump it at the next release.  FIXME: this is unfortunate.
