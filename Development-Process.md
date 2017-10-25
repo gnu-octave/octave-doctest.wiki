@@ -42,16 +42,16 @@ Checklist
 
   * Update NEWS file (date, version number, reformat).
 
-  * Commit (locally for now, no need to push yet).  **Now you can test locally (using make commands below).**
+  * Commit (locally if you want, no need to push yet).  **Now you can test locally (using make commands below).**
 
-  * If packages seem ok, then tag the repo:
+  * ~~If packages seem ok, then tag the repo:~~
 
-      - `git tag -a v2.0.0 -m "Version 2.0.0"`
+      - ~~`git tag -a v2.0.0 -m "Version 2.0.0"`~~
 
-      - `git push --tags origin master`.  If messed up and want to change
-        anything after this, need to bump version number (tag is public).
+      - ~~`git push --tags origin master`.  If messed up and want to change
+        anything after this, need to bump version number (tag is public).~~
 
-      - Push and push tags to sourceforge.
+      - ~~Push and push tags to sourceforge.~~
 
   * Use the maintainer Makefile
 
@@ -60,13 +60,18 @@ Checklist
       - make octave_html
       - make matlab_pkg
 
+  * Push and push tags to **both github and sourceforge.**
+
   * The packages will be in `tmp/`
 
-      - compute the md5sums, upload the packages to github release
-        page, and copy-paste the md5sums.
+      - compute the md5sums.
 
       - create ticket for binaries and doc tarball on sourceforge.
 
+  * Octave-Forge admins will tag.
+
+      - After this happens, push that tag to github.
+      - upload both the Octave and Matlab packages to github release page.
 
 
 AFTER release
