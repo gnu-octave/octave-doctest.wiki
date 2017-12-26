@@ -56,21 +56,20 @@ Checklist
   * Use the maintainer Makefile
 
       - make clean
-      - make octave_pkg
-      - make octave_html
+      - make release
       - make matlab_pkg
 
   * ~~Push and push tags to **both github and sourceforge.**~~
 
   * The packages will be in `tmp/`
 
-      - compute the md5sums.
+      - note the md5sums from "make release" above.
 
-      - create ticket for binaries and doc tarball on sourceforge.
+      - create ticket for binaries and doc tarball on sourceforge (posting the md5sums).
 
   * Octave-Forge admins will tag.
 
-      - After this happens, push that tag to github.
+      - After this happens, fetch and then push that tag to github.
       - upload both the Octave and Matlab packages to github release page.
 
 
