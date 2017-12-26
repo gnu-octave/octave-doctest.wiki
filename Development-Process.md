@@ -60,7 +60,7 @@ Checklist
       - make octave_html
       - make matlab_pkg
 
-  * Push and push tags to **both github and sourceforge.**
+  * ~~Push and push tags to **both github and sourceforge.**~~
 
   * The packages will be in `tmp/`
 
