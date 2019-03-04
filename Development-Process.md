@@ -36,7 +36,7 @@ Checklist
 
   * Update doctest.m:
 
-      - update version number (remove "-dev", check if bump needed).
+      - update version number (remove "+", check if bump needed).
 
   * Update DESCRIPTION file (version number and date).
 
@@ -76,9 +76,4 @@ Checklist
 AFTER release
 -------------
 
-  * Bump version to the next anticipated version and append "-dev" in
-    in doctest.m.  See
-    [PEP 440](https://www.python.org/dev/peps/pep-0440).
-
-  * Leave old version in DESCRIPTION ("-dev" not supported here).  We
-    will bump it at the next release.  FIXME: this is unfortunate.
+  * Append "+" to the version in doctest.m, DESCRIPTION and NEWS.
