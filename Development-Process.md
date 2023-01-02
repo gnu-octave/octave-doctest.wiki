@@ -34,6 +34,8 @@ Many of the items below on the checklist are automated by the maintainer Makefil
 Checklist
 ---------
 
+  * TODO: processes around Octave package releases have changed in 2022: update below.
+
   * Update doctest.m:
 
       - update version number (remove "+", check if bump needed).
