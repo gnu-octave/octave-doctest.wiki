@@ -50,7 +50,7 @@ Checklist
 
       - `git tag -a v0.9.0 -m "Version 0.9.0"`
 
-      - `git push --tags origin main`.  (maybe still `master`).  If messed up and want to change
+      - `git push --tags origin main`.  If we messed up and want to change
         anything after this, need to bump version number (tag is public).
 
       - Push and push tags to SourceForge (as well as GitHub).
