@@ -46,14 +46,14 @@ Checklist
 
   * Commit (locally if you want, no need to push yet).  **Now you can test locally (using make commands below).**
 
-  * ~~If packages seem ok, then tag the repo:~~
+  * If packages seem ok, then tag the repo:
 
-      - ~~`git tag -a v2.0.0 -m "Version 2.0.0"`~~
+      - `git tag -a v0.9.0 -m "Version 0.9.0"`
 
-      - ~~`git push --tags origin master`.  If messed up and want to change
-        anything after this, need to bump version number (tag is public).~~
+      - `git push --tags origin main`.  (maybe still `master`).  If messed up and want to change
+        anything after this, need to bump version number (tag is public).
 
-      - ~~Push and push tags to sourceforge.~~
+      - Push and push tags to SourceForge (as well as GitHub).
 
   * Use the maintainer Makefile
 
@@ -61,18 +61,25 @@ Checklist
       - make release
       - make matlab_pkg
 
-  * Push master branch to **both github and sourceforge.**
-
   * The packages will be in `tmp/`
 
       - note the md5sums from "make release" above.
 
-      - create ticket for binaries and doc tarball on sourceforge (posting the md5sums).
+  * SourceForge file-hosting: subject to change, no longer required.
+      - TODO: consider replacing and automating most of this with GitHub Actions
+      - create ticket for binaries and doc tarball on sourceforge (posting the md5sums and sha256sums).
+      - ~~Octave-Forge admins will tag.~~
+      - ~~After this happens, fetch and then push that tag to github.~~
+      - follow the "Admin" instructions from https://wiki.octave.org/Reviewing_Octave_Forge_packages
+          - push `.tar.gz` using web interface
+          - Can use `sftp` to look around then soemthing like: `rsync -auvn --delete tmp/doctest-html/doctest/ <user>@web.sourceforge.net:/home/project-web/octave/htdocs/packages/doctest/`
 
-  * Octave-Forge admins will tag.
+  * upload both the Octave and Matlab packages to GitHub release page.
 
-      - After this happens, fetch and then push that tag to github.
-      - upload both the Octave and Matlab packages to github release page.
+  * File a merge request to update https://gnu-octave.github.io/packages/doctest
+
+      - I think its ok to self-merge, TBC.
+      - example from 0.8.0: https://github.com/gnu-octave/packages/pull/227
 
 
 AFTER release
